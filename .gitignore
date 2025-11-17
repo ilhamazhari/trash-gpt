@@ -1,0 +1,7 @@
+TrashGPT/*
+TrashGPT-final/*
+.gradio/*
+.vscode/*
+.DS_Store
+unsloth_compiled_cache/*
+ngumpat_dataset_hf/*
